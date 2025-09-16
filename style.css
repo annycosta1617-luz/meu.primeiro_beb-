@@ -1,0 +1,15 @@
+body {
+background-color: #803e00; /* Lilás bem clarinho */
+font-family: Arial, sans-serif;
+text-align: center;
+color: #3c0101;
+paddingc: 20px;
+}
+h1 {
+color: #030203; /* Azul escuro */
+}
+img {
+
+border: 5px solid #2c0202;
+border-radius: 21cm;
+margin-top: 25px;
